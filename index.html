@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>NWTWN Property Intelligence — Acquisition research for 2–4-family investors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1c1915;
+      --ink-soft: #3a352e;
+      --muted: #5e584f;
+      --paper: #f6f1e8;
+      --paper-2: #efe8dc;
+      --card: #fffdf8;
+      --rule: #d8d0c2;
+      --accent: #2f4a3d;
+      --accent-2: #3f5e4e;
+      --gold: #8a6a2f;
+      --warn-bg: #f3e4c8;
+      --warn-ink: #5a3d0c;
+      --fail: #7a2e1f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    a:hover { color: var(--accent-2); }
+    header {
+      border-bottom: 1px solid var(--rule);
+      background: var(--paper);
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    .nav {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 22px 0;
+    }
+    .wordmark {
+      text-decoration: none;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+    .wordmark .brand {
+      font-family: Fraunces, "IBM Plex Serif", Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: 28px;
+      letter-spacing: 0.12em;
+    }
+    .wordmark .sub {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+      font-weight: 600;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--ink-soft);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: Fraunces, "IBM Plex Serif", Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      max-width: 18ch;
+      margin-bottom: 22px;
+    }
+    .lede {
+      max-width: 42em;
+      font-size: 19px;
+      color: var(--ink-soft);
+      margin-bottom: 28px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .pill {
+      border: 1px solid var(--rule);
+      background: var(--card);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #f6f1e8;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 14px 22px;
+      border-radius: 2px;
+      font-size: 15px;
+    }
+    .btn:hover { background: var(--accent-2); color: #fff; }
+    .btn-note {
+      display: block;
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 36em;
+    }
+    section { padding: 64px 0; border-bottom: 1px solid var(--rule); }
+    h2 {
+      font-family: Fraunces, "IBM Plex Serif", Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: clamp(26px, 3vw, 34px);
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+    h3 {
+      font-family: Fraunces, "IBM Plex Serif", Georgia, serif;
+      font-weight: 500;
+      font-size: 22px;
+      margin: 28px 0 10px;
+    }
+    p { margin-bottom: 14px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px 28px;
+      margin-top: 28px;
+    }
+    .item {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      padding: 20px 22px 18px;
+    }
+    .item h3 {
+      font-family: "Source Sans 3", "Helvetica Neue", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+      color: var(--accent);
+    }
+    .item p { margin: 0; font-size: 15.5px; color: var(--ink-soft); }
+    .terms {
+      margin-top: 28px;
+      background: var(--paper-2);
+      padding: 20px 22px;
+      font-size: 15.5px;
+    }
+    .terms strong { color: var(--ink); }
+    .sample-banner {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border: 1px solid #d7b56a;
+      padding: 14px 18px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+    .sample-meta {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+    .excerpt {
+      font-size: 17px;
+      max-width: 48em;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 22px 0 8px;
+      font-size: 15px;
+      background: var(--card);
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    th {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 700;
+      background: var(--paper-2);
+    }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .fail { color: var(--fail); font-weight: 600; }
+    .caption {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .be-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .be {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      padding: 16px 16px 14px;
+    }
+    .be .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: var(--muted); }
+    .be .val { font-family: Fraunces, Georgia, serif; font-size: 22px; margin-top: 4px; }
+    .cta {
+      text-align: center;
+      padding: 72px 0;
+    }
+    .cta p { max-width: 36em; margin: 0 auto 22px; color: var(--ink-soft); }
+    .disclaimer { font-size: 14.5px; color: var(--ink-soft); max-width: 52em; }
+    .disclaimer li { margin: 0 0 8px 18px; }
+    footer {
+      padding: 36px 0 48px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: baseline;
+    }
+    footer .brand-s {
+      font-family: Fraunces, Georgia, serif;
+      color: var(--ink);
+      letter-spacing: 0.08em;
+    }
+    .mobile-metrics { display: none; }
+    .metric-row {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-bottom: 0;
+      padding: 12px 14px;
+    }
+    .metric-row:first-child { border-top-left-radius: 2px; border-top-right-radius: 2px; }
+    .metric-row:last-child { border-bottom: 1px solid var(--rule); }
+    .metric-row .m-name { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+    .metric-row .m-vals { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; font-variant-numeric: tabular-nums; }
+    .metric-row .m-vals span { display: block; }
+    .metric-row .m-vals small { display: block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    .metric-row .m-target { margin-top: 8px; font-size: 13px; color: var(--ink-soft); }
+    @media (max-width: 800px) {
+      .wrap { padding: 0 18px; }
+      .nav { flex-direction: column; align-items: flex-start; gap: 14px; padding: 18px 0; }
+      .hero { padding: 48px 0 40px; }
+      section { padding: 44px 0; }
+      .grid, .be-grid { grid-template-columns: 1fr; }
+      table { font-size: 13.5px; }
+      th, td { padding: 8px 8px; }
+      h1 { max-width: none; }
+    }
+    @media (max-width: 520px) {
+      .table-scroll { display: none; }
+      .mobile-metrics { display: block; margin: 22px 0 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="wordmark" href="#top">
+        <span class="brand">NWTWN</span>
+        <span class="sub">Property Intelligence</span>
+      </a>
+      <nav aria-label="Page">
+        <ul>
+          <li><a href="#offer">The report</a></li>
+          <li><a href="#sample">Sample</a></li>
+          <li><a href="#call">Request a call</a></li>
+          <li><a href="#scope">Scope</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="kicker">Brooklyn · Research only</p>
+        <h1>An outsourced acquisition research desk.</h1>
+        <p class="lede">NWTWN Property Intelligence prepares source-checked research for small investors buying 2–4-family properties in Brooklyn and the Bronx. One property, one revision, two-business-day turnaround.</p>
+        <div class="pills">
+          <span class="pill">$250 pilot report</span>
+          <span class="pill">One property</span>
+          <span class="pill">One revision included</span>
+          <span class="pill">Two business days</span>
+        </div>
+        <a class="btn" href="mailto:justin@nwtwnintelligence.com?subject=Discovery%20call%20request%20%E2%80%94%20NWTWN%20Property%20Intelligence&body=Hi%20Justin%2C%0A%0AI%27d%20like%20to%20schedule%20a%2020-minute%20discovery%20call.%0A%0AName%3A%0ACompany%3A%0ATypical%20buy%20area%3A%0APreferred%20times%3A%0A">Request a discovery call</a>
+        <span class="btn-note">Or email justin@nwtwnintelligence.com directly.</span>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <p class="kicker">Founder</p>
+        <h2>Justin Ames</h2>
+        <p>Justin Ames is the founder of NWTWN Intelligence, a NYC-based property research initiative focused on helping small multifamily investors understand acquisition costs, public-record risks and financial scenarios before committing capital.</p>
+      </div>
+    </section>
+
+    <section id="offer">
+      <div class="wrap">
+        <p class="kicker">The $250 pilot</p>
+        <h2>What the report includes</h2>
+        <p>Each pilot covers one property you are considering. You receive a written analysis within two business days of a complete intake, plus one revision.</p>
+        <div class="grid">
+          <div class="item">
+            <h3>Ownership and liens</h3>
+            <p>Property records and ACRIS ownership, deeds, mortgages, and liens of record, including tax-lien lists where they apply.</p>
+          </div>
+          <div class="item">
+            <h3>Violations and permits</h3>
+            <p>HPD, DOB, and ECB/OATH violations, open jobs, and permits, with outstanding penalties called out when they appear in the record.</p>
+          </div>
+          <div class="item">
+            <h3>Zoning and building facts</h3>
+            <p>Zoning and PLUTO building data, lot size, legal use, and certificate of occupancy findings when a CO can be retrieved.</p>
+          </div>
+          <div class="item">
+            <h3>Comparable sales</h3>
+            <p>Recent arms-length comps from the Department of Finance rolling sales file, with price and price-per-square-foot ranges.</p>
+          </div>
+          <div class="item">
+            <h3>Rent context</h3>
+            <p>Rent estimates set against HUD Fair Market Rent (SAFMR) and StreetEasy/ZORI market context, separate from any unverified seller claims.</p>
+          </div>
+          <div class="item">
+            <h3>Deal math</h3>
+            <p>Base, downside, and upside scenarios with NOI, DSCR, cap rate, cash-on-cash, peak funding, and break-evens. Five-year IRR and equity multiple are shown when the cash-flow path supports a valid IRR; if it does not, the report says “no valid IRR.”</p>
+          </div>
+        </div>
+        <div class="terms">
+          <strong>Who it is for.</strong> Small investors evaluating 2–4-family buildings in Brooklyn and the Bronx. The work is informational research only — not brokerage, appraisal, negotiation, or investment advice, and there are no transaction-based fees.
+        </div>
+      </div>
+    </section>
+
+    <section id="sample">
+      <div class="wrap">
+        <p class="kicker">Example of the work</p>
+        <h2>Hypothetical sample report</h2>
+        <div class="sample-banner">Hypothetical sample — fictional client inputs — not investment advice</div>
+        <p class="sample-meta">Example: 3-family, Bronx. All client inputs are fictional. Figures are rounded and illustrative so they cannot be matched to a real property record.</p>
+        <div class="excerpt">
+          <p>This example tests a fictional $820,000 ask at 75% LTV against a 1.20 DSCR, 6% cash-on-cash, 6% cap-rate, and 12% IRR target, with $280,000 cash available. The public record showed open building violations and a tax lien, and legal use needed to be confirmed against the certificate of occupancy. Recent three-family sales in the surrounding area generally clustered below the fictional ask.</p>
+          <p>If the building matches its legal use and the fictional inputs hold, no scenario met the DSCR, cash-on-cash, or IRR targets, and only the upside met the 6% cap-rate target. This is a demonstration of how findings are presented. It is not a recommendation to buy, not buy, or offer on any property.</p>
+        </div>
+        <h3>Stabilized results (5-year hold)</h3>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th class="num">Downside</th>
+                <th class="num">Base</th>
+                <th class="num">Upside</th>
+                <th>Client target</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Stabilized NOI (year-1 $)</td>
+                <td class="num">$36,000</td>
+                <td class="num">$44,000</td>
+                <td class="num">$51,000</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>DSCR (stabilized)</td>
+                <td class="num">0.62</td>
+                <td class="num">0.81</td>
+                <td class="num">0.99</td>
+                <td>≥ 1.20 <span class="fail">Fail, all</span></td>
+              </tr>
+              <tr>
+                <td>Cap rate on price</td>
+                <td class="num">4.4%</td>
+                <td class="num">5.4%</td>
+                <td class="num">6.2%</td>
+                <td>≥ 6% · upside only</td>
+              </tr>
+              <tr>
+                <td>Cash-on-cash (stabilized)</td>
+                <td class="num">−5.8%</td>
+                <td class="num">−2.9%</td>
+                <td class="num">−0.2%</td>
+                <td>≥ 6% <span class="fail">Fail, all</span></td>
+              </tr>
+              <tr>
+                <td>IRR (5-year)</td>
+                <td class="num">−46%</td>
+                <td class="num">−18%</td>
+                <td class="num">−6%</td>
+                <td>≥ 12% <span class="fail">Fail, all</span></td>
+              </tr>
+              <tr>
+                <td>Cash through year 1</td>
+                <td class="num">$380,000</td>
+                <td class="num">$350,000</td>
+                <td class="num">$330,000</td>
+                <td>$280,000 available</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="mobile-metrics" aria-hidden="false">
+          <div class="metric-row">
+            <div class="m-name">Stabilized NOI (year-1 $)</div>
+            <div class="m-vals"><span><small>Downside</small>$36,000</span><span><small>Base</small>$44,000</span><span><small>Upside</small>$51,000</span></div>
+          </div>
+          <div class="metric-row">
+            <div class="m-name">DSCR (stabilized)</div>
+            <div class="m-vals"><span><small>Downside</small>0.62</span><span><small>Base</small>0.81</span><span><small>Upside</small>0.99</span></div>
+            <div class="m-target">Target ≥ 1.20 · <span class="fail">Fail, all</span></div>
+          </div>
+          <div class="metric-row">
+            <div class="m-name">Cap rate on price</div>
+            <div class="m-vals"><span><small>Downside</small>4.4%</span><span><small>Base</small>5.4%</span><span><small>Upside</small>6.2%</span></div>
+            <div class="m-target">Target ≥ 6% · upside only</div>
+          </div>
+          <div class="metric-row">
+            <div class="m-name">Cash-on-cash (stabilized)</div>
+            <div class="m-vals"><span><small>Downside</small>−5.8%</span><span><small>Base</small>−2.9%</span><span><small>Upside</small>−0.2%</span></div>
+            <div class="m-target">Target ≥ 6% · <span class="fail">Fail, all</span></div>
+          </div>
+          <div class="metric-row">
+            <div class="m-name">IRR (5-year)</div>
+            <div class="m-vals"><span><small>Downside</small>−46%</span><span><small>Base</small>−18%</span><span><small>Upside</small>−6%</span></div>
+            <div class="m-target">Target ≥ 12% · <span class="fail">Fail, all</span></div>
+          </div>
+          <div class="metric-row">
+            <div class="m-name">Cash through year 1</div>
+            <div class="m-vals"><span><small>Downside</small>$380,000</span><span><small>Base</small>$350,000</span><span><small>Upside</small>$330,000</span></div>
+            <div class="m-target">$280,000 cash available</div>
+          </div>
+        </div>
+        <p class="caption">Illustrative, internally consistent figures for a hypothetical 3-family in the Bronx. When a cash-flow path has no valid IRR, the report will say “no valid IRR,” not “total loss.”</p>
+        <h3>Base-case break-evens</h3>
+        <p>Modeled thresholds with one input changed at a time. These are not offer prices or advice.</p>
+        <div class="be-grid">
+          <div class="be"><div class="label">Price for $0 cash flow</div><div class="val">$665,000</div></div>
+          <div class="be"><div class="label">Price for DSCR 1.20</div><div class="val">$555,000</div></div>
+          <div class="be"><div class="label">Rent / unit for $0 cash flow</div><div class="val">$2,950</div></div>
+        </div>
+        <p class="caption">Rounded base-case thresholds, holding other modeled inputs constant. These are not offer prices or advice.</p>
+      </div>
+    </section>
+
+    <section id="call" class="cta">
+      <div class="wrap">
+        <p class="kicker">Next step</p>
+        <h2>Request a discovery call</h2>
+        <p>If you buy 2–4-family properties in Brooklyn or the Bronx and want to talk through the last deal you evaluated, send a note for a 20-minute call. No report is started, and nothing is charged, until you ask for a paid pilot.</p>
+        <a class="btn" href="mailto:justin@nwtwnintelligence.com?subject=Discovery%20call%20request%20%E2%80%94%20NWTWN%20Property%20Intelligence&body=Hi%20Justin%2C%0A%0AI%27d%20like%20to%20schedule%20a%2020-minute%20discovery%20call.%0A%0AName%3A%0ACompany%3A%0ATypical%20buy%20area%3A%0APreferred%20times%3A%0A">Email justin@nwtwnintelligence.com</a>
+        <span class="btn-note" style="margin-left:auto;margin-right:auto;">Interim address only. This can later switch to justin@yourdomain.</span>
+      </div>
+    </section>
+
+    <section id="scope">
+      <div class="wrap">
+        <p class="kicker">Important</p>
+        <h2>Research-only scope</h2>
+        <div class="disclaimer">
+          <ul>
+            <li>NWTWN Property Intelligence is an informational research service of NwtnSQR Tech LLC. It is not a licensed real estate broker and does not provide brokerage, appraisal, negotiation, legal, tax, or investment advice.</li>
+            <li>We do not broker properties, negotiate on your behalf, appraise property, or take transaction-based fees.</li>
+            <li>Reports do not tell you to buy, not buy, or make an offer. You should verify every fact and estimate independently with your own attorney, lender, engineer, insurer, and contractor before committing capital.</li>
+            <li>Figures are drawn from public New York City sources (including ACRIS, PLUTO, Department of Finance rolling sales and tax records, HPD, DOB, ECB/OATH, tax-lien lists, and HUD Fair Market Rents) and from published market series such as StreetEasy/ZORI. Public data may be incomplete or contain errors, and it can change after the access date stated in a report.</li>
+            <li>The sample above is a hypothetical example with fictional inputs and rounded, non-identifying figures. It is not an appraisal and not a representation of results you should expect.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div><span class="brand-s">NWTWN</span> Property Intelligence<br>NwtnSQR Tech LLC · Brooklyn, NY</div>
+      <div>Informational research only.</div>
+    </div>
+  </footer>
+</body>
+</html>
